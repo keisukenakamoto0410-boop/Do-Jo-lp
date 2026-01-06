@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do Jo - Safe Japanese Conversation Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Zen Maru Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #fffaf5;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #1a202c;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: #1a202c;
+            margin-bottom: 2rem;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: #2d3748;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin: 0.25rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(249, 115, 22, 0.4);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid #3b82f6;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .empathy-card {
+            border-left-color: #ef4444;
+        }
+
+        .diff-card {
+            border-left-color: #22c55e;
+        }
+
+        .step-card {
+            border-left-color: #8b5cf6;
+        }
+
+        .step-number {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: #3b82f6;
+            color: white;
+            border-radius: 50%;
+            line-height: 40px;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            text-align: left;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: #1a202c;
+            margin-bottom: 0.5rem;
+        }
+
+        .faq-answer {
+            color: #4a5568;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+            border: 2px dashed #22c55e;
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .campaign-banner {
+            background: linear-gradient(135deg, #fef3c7, #fbbf24);
+            border-radius: 15px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            animation: pulse 3s infinite;
+        }
+
+        .safety-badges {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .safety-badge {
+            background: #22c55e;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 500;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.8rem; }
+            .section { padding: 1rem; }
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="section" id="hero">
+        <div class="container">
+            <div class="badge">Limited: 10 Winners Only!</div>
+            <div class="badge">Early Bird Special</div>
+
+            <h1>Scared to speak with Japanese people?</h1>
+            <p style="font-size: 1.4rem; color: #2d3748; font-weight: 500;">
+                Safe 30-minute conversation where mistakes and silence are OK
+            </p>
+
+            <div class="safety-badges">
+                <div class="safety-badge">😊 Mistakes OK</div>
+                <div class="safety-badge">🤫 Silence OK</div>
+                <div class="safety-badge">📚 N4+ Welcome</div>
+            </div>
+
+            <a href="https://forms.gle/anstYYYMQ7uVuc7D8" class="cta-button" target="_blank">
+                Start Free Japanese Practice
+            </a>
+
+            <p style="font-size: 1rem; color: #666; margin-top: 1rem;">
+                *Completely free. No credit card required.
+            </p>
+        </div>
+    </section>
+
+    <!-- Empathy Section -->
+    <section class="section" id="empathy">
+        <div class="container">
+            <h2>Do you feel this way?</h2>
+
+            <div class="feature-grid">
+                <div class="card empathy-card">
+                    <h3>😰</h3>
+                    <p>"I get nervous speaking with Japanese people..."</p>
+                </div>
+
+                <div class="card empathy-card">
+                    <h3>😓</h3>
+                    <p>"I'm afraid of making mistakes..."</p>
+                </div>
+
+                <div class="card empathy-card">
+                    <h3>😵</h3>
+                    <p>"What if I can't understand what they're saying?"</p>
+                </div>
+
+                <div class="card empathy-card">
+                    <h3>😶</h3>
+                    <p>"I'm scared of awkward silence..."</p>
+                </div>
+
+                <div class="card empathy-card">
+                    <h3>😔</h3>
+                    <p>"I don't want to be judged on my Japanese..."</p>
+                </div>
+
+                <div class="card empathy-card">
+                    <h3>😢</h3>
+                    <p>"I want to practice, but I'm too scared to try..."</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3 style="color: #22c55e;">💚 You are not alone</h3>
+                <p style="font-size: 1.3rem; color: #2d3748;">
+                    Your Japanese is already good enough. You just need a safe space to practice.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentiation Section -->
+    <section class="section" id="differentiation">
+        <div class="container">
+            <h2>Why Do Jo is Different</h2>
+
+            <div class="feature-grid">
+                <div class="card diff-card">
+                    <h3 style="color: #ef4444;">❌ NOT Language Exchange</h3>
+                    <p>No pressure to teach each other. You don't need to help them with English!</p>
+                </div>
+
+                <div class="card diff-card">
+                    <h3 style="color: #ef4444;">❌ NOT Teacher's Lesson</h3>
+                    <p>No evaluation, tests, or homework. No pressure to be perfect!</p>
+                </div>
+
+                <div class="card diff-card">
+                    <h3 style="color: #22c55e;">✅ YES! 'No Evaluation' Conversation</h3>
+                    <p>Mistakes OK. Silence OK. Just natural, supportive conversation!</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem;">
+                <h2 style="color: #3b82f6;">Why are Japanese seniors easy to talk to?</h2>
+
+                <div class="feature-grid">
+                    <div class="card">
+                        <h3>👩‍🏫 They enjoy teaching</h3>
+                        <p>Seniors love sharing their knowledge and helping younger people learn.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>👂 They listen patiently</h3>
+                        <p>They have time and patience to listen to your Japanese at your own pace.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>💝 They support you warmly</h3>
+                        <p>Like talking to a kind grandparent - no judgment, only encouragement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section" id="how-it-works">
+        <div class="container">
+            <h2>How It Works (3 Simple Steps)</h2>
+
+            <div class="feature-grid">
+                <div class="card step-card">
+                    <div class="step-number">1</div>
+                    <h3>📝 Send your study notes or memos</h3>
+                    <p>No need for perfect notes! Handwritten memos or simple text is totally fine. Just share what you learned today or want to talk about.</p>
+                </div>
+
+                <div class="card step-card">
+                    <div class="step-number">2</div>
+                    <h3>📋 We prepare the conversation flow</h3>
+                    <p>Based on your notes, we'll prepare a simple conversation guide to help the session go smoothly.</p>
+                </div>
+
+                <div class="card step-card">
+                    <div class="step-number">3</div>
+                    <h3>💬 30 minutes of safe conversation with a Japanese senior</h3>
+                    <p>Talk at your own pace. Mistakes and silence are completely OK. The senior will listen warmly and support you.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3 style="color: #8b5cf6;">🌟 Remember</h3>
+                <p>Complete notes are not required! Running notes are OK! No textbook photos needed!</p>
+            </div>
+
+            <a href="https://forms.gle/anstYYYMQ7uVuc7D8" class="cta-button" target="_blank">
+                Start Free Japanese Practice
+            </a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+        <div class="container">
+            <h2>FAQ - Your Worries Answered</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: What if I make a lot of mistakes?</div>
+                <div class="faq-answer">That's totally OK! Mistakes are part of learning. Japanese seniors understand this and will patiently listen. They won't correct every mistake - they'll focus on understanding you and having a natural conversation.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: What if I don't understand what they're saying?</div>
+                <div class="faq-answer">The senior will speak slowly and use simple words. If you don't understand, just say "Sumimasen, mou ichido onegaishimasu" (Sorry, one more time please). They'll repeat or explain in an easier way.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: What if there's awkward silence?</div>
+                <div class="faq-answer">Don't worry! Silence is completely normal in conversation. The senior is prepared for this and will help guide the conversation. You can always refer to your notes or ask them to talk about their hobbies.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: Do I need to prepare perfectly?</div>
+                <div class="faq-answer">No need for perfection! Simple notes about what you studied or want to practice are enough. Even rough handwritten notes or basic topics like "weather" or "food" work perfectly.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: What level of Japanese do I need?</div>
+                <div class="faq-answer">N4 level or above is recommended. If you can introduce yourself, talk about basic daily activities, and understand simple questions, you're ready! The goal is practice, not perfection.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section" id="final-cta">
+        <div class="container">
+            <h2>Ready to take your first step?</h2>
+
+            <div class="campaign-banner">
+                <h3 style="margin-bottom: 1rem;">🎉 Early Bird Special: 10 Lucky Winners Get FREE Trial Sessions!</h3>
+                <p style="font-weight: 600;">Valid until March 31, 2026</p>
+            </div>
+
+            <p style="font-size: 1.3rem; margin: 2rem 0;">Completely free registration. No credit card required.</p>
+
+            <div class="safety-badges">
+                <div class="safety-badge">🆓 Free</div>
+                <div class="safety-badge">📝 No Evaluation</div>
+                <div class="safety-badge">🎌 N4+ Welcome</div>
+            </div>
+
+            <div class="highlight-box">
+                <h3 style="color: #22c55e;">💬 Let's Build Do Jo Together</h3>
+                <p>Your feedback after the trial session is precious to us. We will continuously improve Do Jo based on everyone's opinions. Let's create the best Japanese conversation practice platform together!</p>
+            </div>
+
+            <p style="font-size: 1.1rem; color: #f97316; font-weight: 600; margin: 2rem 0;">
+                ⚡ The first 10 registrants will be randomly selected for a FREE trial session!
+            </p>
+
+            <a href="https://forms.gle/anstYYYMQ7uVuc7D8" class="cta-button" target="_blank" style="font-size: 1.4rem; padding: 1.2rem 2.5rem;">
+                Start Free Japanese Practice
+            </a>
+
+            <p style="font-size: 1rem; color: #666; margin-top: 1rem;">
+                Register now to enter the lottery!
+            </p>
+
+            <p style="font-size: 0.9rem; color: #999; margin-top: 2rem;">
+                *No credit card required
+            </p>
+        </div>
+    </section>
+
+</body>
+</html>
